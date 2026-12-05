@@ -1,9 +1,0 @@
-; Demonstrates a bounded loop in the XA-VM.
-MOV R0, 5
-LOOP:
-PRINTI R0
-NEWLINE
-SUB R0, 1
-JNZ R0, LOOP
-PRINTLN "COUNT COMPLETE"
-HALT
