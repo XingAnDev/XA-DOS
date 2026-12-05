@@ -1,0 +1,20 @@
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+PRINTLN "Silver Wolf, I love you!"
+
+MOV R0, 100
+MOV R1, 200
+ADD R0, 200
+
+PRINT "RESULT: "
+PRINTI R0
+NEWLINE
+
+HALT
