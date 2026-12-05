@@ -34,7 +34,25 @@ XA-DOS is a freestanding kernel project, not a Linux distribution. It boots thro
 
 XA-DOS 0.0.6 is an early integrated-kernel milestone. The development container has successfully cross-compiled all 13 kernel C translation units and linked an x86-64 ELF64 kernel. Host-side AddressSanitizer/UndefinedBehaviorSanitizer tests cover the filesystem, bytecode runtime, memory allocators, keyboard decoding, command history, and completion logic.
 
-**The exact 0.0.6 source snapshot still needs a fresh Windows PowerShell ISO build and VMware UEFI boot confirmation.** Previous XA-DOS 0.0.1/0.0.2 revisions booted in VMware, but that does not prove every change in 0.0.6 is hardware-tested. See [`docs/TESTING.md`](docs/TESTING.md).
+## Hardware Verification
+
+XA-DOS 0.0.6 has been successfully booted
+and tested on physical x86-64 hardware.
+
+Verified hardware configuration:
+
+| Component | Configuration |
+|---|---|
+| Architecture | x86-64 |
+| CPU | Dual-core x86 processor |
+| Memory | 2 GB RAM |
+| Environment | Physical hardware |
+
+The maintainer reports that all implemented
+features worked correctly during physical
+hardware testing.
+
+XA-DOS has also been tested in VMware Workstation.
 
 ## Features in 0.0.6
 
