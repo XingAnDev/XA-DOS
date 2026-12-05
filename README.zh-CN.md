@@ -34,7 +34,22 @@ XA-DOS 是独立内核项目，不是 Linux 发行版。它使用 Limine 启动�
 
 XA-DOS 0.0.6 是一个早期的内核与运行时集成里程碑。开发容器中已成功将全部 13 个内核 C 编译单元交叉编译，并链接为 x86-64 ELF64 内核。主机侧 AddressSanitizer/UndefinedBehaviorSanitizer 测试覆盖文件系统、字节码运行时、内存分配器、键盘扫描码、命令历史和补全逻辑。
 
-**当前这个 0.0.6 源码快照仍需要在目标 Windows 主机上重新执行 PowerShell ISO 构建，并在 VMware 中确认 UEFI 启动。** 之前的 XA-DOS 0.0.1/0.0.2 版本曾在 VMware 中启动，但这不能替代对 0.0.6 全部改动的实机验证。详见 [`docs/TESTING.md`](docs/TESTING.md)。
+## 硬件验证
+
+XA-DOS 0.0.6 已成功启动，并在物理 x86-64 硬件上进行了测试。
+
+已验证的硬件配置：
+
+| 组件 | 配置 |
+|---|---|
+| 架构 | x86-64 |
+| CPU | 双核 x86 处理器 |
+| 内存 | 2 GB RAM |
+| 环境 | 物理硬件 |
+
+维护人员报告所有实现的功能在物理硬件测试中均正常工作。
+
+XA-DOS 也在 VMware Workstation 中进行了测试。
 
 ## 0.0.6 功能
 
